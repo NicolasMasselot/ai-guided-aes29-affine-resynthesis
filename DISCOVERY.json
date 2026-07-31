@@ -1,0 +1,42 @@
+{
+  "title": "AI-Guided Joint Affine Resynthesis of a 29-AND AES S-box",
+  "discovery_date": "2026-07-31",
+  "candidate": "circuits/aes-sbox-fwd-g194-a29-x161-n4-d31-ad6.slp",
+  "candidate_sha256": "229181ee31a6d16b660d18ebbaf700837d6932153cdd52e99abe7c753a87e3c4",
+  "metrics": {
+    "and": 29,
+    "xor": 161,
+    "not": 4,
+    "total_gates": 194,
+    "ordinary_depth": 31,
+    "and_depth": 6
+  },
+  "published_baseline": {
+    "repository": "https://github.com/umizame/S-box_29-AND",
+    "commit": "8f722b52bc5b0f30f51211457f2b0d03af1b35b8",
+    "circuit_sha256": "f41861c4b15bc78840708a5da2fab6ca9dd204c1e3e572cae49912c713bf18d3",
+    "metrics": {
+      "and": 29,
+      "xor": 195,
+      "not": 4,
+      "total_gates": 228,
+      "ordinary_depth": 35,
+      "and_depth": 6
+    }
+  },
+  "search": {
+    "operator": "joint multi-output common-subexpression extraction plus depth-aware balancing",
+    "seed": 29000570,
+    "elapsed_seconds": 672,
+    "paid_compute_eur": 0
+  },
+  "verification": [
+    "strict acyclic SLP parser",
+    "exact counts and depths",
+    "complete 256-point evaluation",
+    "independent GF(2^8) AES definition",
+    "identity of 29 normalized AND-factor pairs and 8 output masks",
+    "fixed SHA-256 digest"
+  ]
+}
+

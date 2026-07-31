@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this circuit or search method, cite the archived release."
+title: "AI-Guided Joint Affine Resynthesis of a 29-AND AES S-box"
+type: software
+authors:
+  - family-names: Masselot
+    given-names: Nicolas
+date-released: 2026-07-31
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/NicolasMasselot/ai-guided-aes29-affine-resynthesis"
+keywords:
+  - AES
+  - Boolean circuits
+  - multiplicative complexity
+  - affine resynthesis
+  - AI-guided discovery
+

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+scripts/upstream/
+circuits/reproduced.slp
+

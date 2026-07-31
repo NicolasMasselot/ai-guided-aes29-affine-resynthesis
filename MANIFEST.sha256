@@ -1,0 +1,14 @@
+d2031c117a206eef9d3003a46fe7b030fc517e3b3c0608219bb634eb38a2807c  ./.gitignore
+e607e657c16e0fe17122e4be86cf89ffe3e37efddf9f11f4cad9a4e69eee4e94  ./CITATION.cff
+898654713bb5f8333da2cf6d39572cebf77aaa628799dcdd22f26eeb68852d7d  ./CONTRIBUTIONS.md
+9863bd75b82b10c32578144ca62f6239e714f9a3179b606f3a24a5b58ebb8627  ./DISCOVERY.json
+7c1e03b9652995fac7a7d06ac1e10032db2fda4fb1433ef1eeea7f5517d41ad7  ./LICENSE
+198807cac272f96532dffb8fe36ad334cb0c965faddae0ed1f4c9abe724277d9  ./PRIOR_ART.md
+e64cfc475c341e46d376577de613397289a4ac82eb9bf7903862c54832779200  ./README.md
+229181ee31a6d16b660d18ebbaf700837d6932153cdd52e99abe7c753a87e3c4  ./circuits/aes-sbox-fwd-g194-a29-x161-n4-d31-ad6.slp
+7a860c63135e7915018a2bdf9425ac2e61dfabbfb32707e0fbcc7ee7b3349ad9  ./note/ai-guided-joint-affine-resynthesis-aes29.pdf
+f22b084bd4826cb68d5498e7db064dd3a0c2a2f64e4c694263eb10620e12bcbd  ./note/technical-note.md
+98cfd8f84cd7612c30485b9a620d7b15dffeb6e5ea2aee1adcb65b5b13a2b665  ./scripts/fetch_upstream.py
+7200814842d095812b41e376f7eef32e69ad4d13568c6eaf5413b4f046731da4  ./scripts/generate_note.py
+d0ee05a29f1ea76ada513db4c5a894724dee0032096b92cd7bce096c2bc0b715  ./scripts/output_cse_search.py
+b71f2ea51b2d6507e3d53713b27f892474527f0d3cdff394a7e97c38259692bc  ./verify_all.py
